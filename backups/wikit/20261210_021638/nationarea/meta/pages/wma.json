@@ -1,0 +1,62 @@
+{
+    "name": "wma",
+    "version": 18,
+    "revisions": [
+        {
+            "revision": 4,
+            "global_revision": 1548859496,
+            "author": 8343886,
+            "stamp": 1796648036,
+            "flags": "A",
+            "commentary": "移除标签：坎日瑞, 法案。"
+        },
+        {
+            "revision": 3,
+            "global_revision": 1546205590,
+            "author": 9913959,
+            "stamp": 1787441228,
+            "flags": "S",
+            "commentary": ""
+        },
+        {
+            "revision": 2,
+            "global_revision": 1546205561,
+            "author": 9913959,
+            "stamp": 1787441088,
+            "flags": "A",
+            "commentary": "已新增标签：小作品。"
+        },
+        {
+            "revision": 1,
+            "global_revision": 1546180322,
+            "author": 9913959,
+            "stamp": 1787342648,
+            "flags": "A",
+            "commentary": "已新增标签：军事, 坎日瑞, 法案, 艾尔登。"
+        },
+        {
+            "revision": 0,
+            "global_revision": 1546180304,
+            "author": 9913959,
+            "stamp": 1787342568,
+            "flags": "N",
+            "commentary": ""
+        }
+    ],
+    "files": [],
+    "page_id": 1469212084,
+    "votings": [
+        [
+            9899603,
+            true
+        ]
+    ],
+    "tags": [
+        "军事",
+        "小作品",
+        "艾尔登"
+    ],
+    "title": "战时总动员法",
+    "sitemap_update": 1796648036000,
+    "is_locked": false
+}
