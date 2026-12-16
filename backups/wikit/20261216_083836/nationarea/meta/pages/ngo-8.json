@@ -1,0 +1,73 @@
+{
+    "name": "ngo-8",
+    "version": 18,
+    "revisions": [
+        {
+            "revision": 4,
+            "global_revision": 1548865149,
+            "author": 9655278,
+            "stamp": 1796663233,
+            "flags": "A",
+            "commentary": "已新增标签：组织。"
+        },
+        {
+            "revision": 3,
+            "global_revision": 1548864912,
+            "author": 9655278,
+            "stamp": 1796662941,
+            "flags": "S",
+            "commentary": ""
+        },
+        {
+            "revision": 2,
+            "global_revision": 1548864894,
+            "author": 9655278,
+            "stamp": 1796662877,
+            "flags": "F",
+            "commentary": "已上传文件 “TDCG.mp3”。"
+        },
+        {
+            "revision": 1,
+            "global_revision": 1548864768,
+            "author": 9655278,
+            "stamp": 1796662567,
+            "flags": "S",
+            "commentary": ""
+        },
+        {
+            "revision": 0,
+            "global_revision": 1548864721,
+            "author": 9655278,
+            "stamp": 1796662429,
+            "flags": "N",
+            "commentary": ""
+        }
+    ],
+    "files": [
+        {
+            "file_id": 11963149,
+            "name": "TDCG.mp3",
+            "url": "https://nationarea.wikidot.com/local--files/ngo-8/TDCG.mp3",
+            "size": "2.59 MB (2713434 Bytes)",
+            "size_bytes": 2713434,
+            "mime": "audio/mpeg",
+            "content": "Audio file with ID3 version 2.4.0, contains: MPEG ADTS, layer III, v1, 64 kbps, 44.1 kHz, Stereo",
+            "author": 9655278,
+            "stamp": 1796662877,
+            "internal_version": 1
+        }
+    ],
+    "page_id": 1470229624,
+    "tags": [
+        "组织"
+    ],
+    "title": "国际铁路协会",
+    "sitemap_update": 1796663233000,
+    "votings": [
+        [
+            8343886,
+            true
+        ]
+    ],
+    "is_locked": false
+}
