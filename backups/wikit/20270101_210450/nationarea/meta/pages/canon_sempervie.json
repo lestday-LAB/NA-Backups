@@ -1,0 +1,121 @@
+{
+    "name": "canon:sempervie",
+    "version": 18,
+    "revisions": [
+        {
+            "revision": 6,
+            "global_revision": 1549354888,
+            "author": 8343886,
+            "stamp": 1798781009,
+            "flags": "S",
+            "commentary": ""
+        },
+        {
+            "revision": 5,
+            "global_revision": 1549354876,
+            "author": 8343886,
+            "stamp": 1798780889,
+            "flags": "F",
+            "commentary": "已上传文件 “accurate”。"
+        },
+        {
+            "revision": 4,
+            "global_revision": 1549354859,
+            "author": 8343886,
+            "stamp": 1798780784,
+            "flags": "F",
+            "commentary": "已上传文件 “terrain”。"
+        },
+        {
+            "revision": 3,
+            "global_revision": 1549354854,
+            "author": 8343886,
+            "stamp": 1798780720,
+            "flags": "F",
+            "commentary": "已上传文件 “border”。"
+        },
+        {
+            "revision": 2,
+            "global_revision": 1549354851,
+            "author": 8343886,
+            "stamp": 1798780702,
+            "flags": "F",
+            "commentary": "已上传文件 “climate”。"
+        },
+        {
+            "revision": 1,
+            "global_revision": 1549354810,
+            "author": 8343886,
+            "stamp": 1798780668,
+            "flags": "A",
+            "commentary": "已新增标签：森珀维, 设定中心。"
+        },
+        {
+            "revision": 0,
+            "global_revision": 1549354806,
+            "author": 8343886,
+            "stamp": 1798780639,
+            "flags": "N",
+            "commentary": ""
+        }
+    ],
+    "files": [
+        {
+            "file_id": 11984827,
+            "name": "accurate",
+            "url": "https://nationarea.wikidot.com/local--files/canon:sempervie/accurate",
+            "size": "627.45 kB (642509 Bytes)",
+            "size_bytes": 642509,
+            "mime": "image/png",
+            "content": "PNG image data, 2000 x 960, 8-bit/color RGBA, non-interlaced",
+            "author": 8343886,
+            "stamp": 1798780889,
+            "internal_version": 1
+        },
+        {
+            "file_id": 11984825,
+            "name": "border",
+            "url": "https://nationarea.wikidot.com/local--files/canon:sempervie/border",
+            "size": "10.8 kB (11062 Bytes)",
+            "size_bytes": 11062,
+            "mime": "image/png",
+            "content": "PNG image data, 1000 x 480, 8-bit/color RGBA, non-interlaced",
+            "author": 8343886,
+            "stamp": 1798780720,
+            "internal_version": 1
+        },
+        {
+            "file_id": 11984824,
+            "name": "climate",
+            "url": "https://nationarea.wikidot.com/local--files/canon:sempervie/climate",
+            "size": "15.46 kB (15833 Bytes)",
+            "size_bytes": 15833,
+            "mime": "image/png",
+            "content": "PNG image data, 1000 x 480, 8-bit/color RGBA, non-interlaced",
+            "author": 8343886,
+            "stamp": 1798780702,
+            "internal_version": 1
+        },
+        {
+            "file_id": 11984826,
+            "name": "terrain",
+            "url": "https://nationarea.wikidot.com/local--files/canon:sempervie/terrain",
+            "size": "13.57 kB (13896 Bytes)",
+            "size_bytes": 13896,
+            "mime": "image/png",
+            "content": "PNG image data, 1000 x 480, 8-bit/color RGBA, non-interlaced",
+            "author": 8343886,
+            "stamp": 1798780784,
+            "internal_version": 1
+        }
+    ],
+    "page_id": 1470432884,
+    "tags": [
+        "森珀维",
+        "设定中心"
+    ],
+    "title": "森珀维 中心页",
+    "sitemap_update": 1798781009000,
+    "votings": [],
+    "is_locked": false
+}
